@@ -1,0 +1,301 @@
+{
+  "_comment": "Messages and states for Employees only.",
+  "ways": {
+    "StartCommandEmployees": {
+      "messages": {
+        "StartMessage": {
+          "message": [
+            "🔨 Welcome to TaskCity — the place for professionals and workers!\n\n",
+            "Here you can find new jobs, tasks, and opportunities to earn.\n",
+            "It doesn't matter what your specialty is:\n",
+            "   -🛠️ Handyman, builder, cleaner, repair specialist\n",
+            "   -👨‍🔧 Electrician, plumber, driver, loader\n",
+            "   -💼 Any skilled worker ready to help\n\n",
+            "👉 We connect people who need help with those who can provide it.\n",
+            "Why is this convenient?\n\n",
+            "   ✅ Fast — get tasks in minutes, not days\n",
+            "   ✅ Safe — all jobs are verified, chat is anonymous\n",
+            "   ✅ Free — the bot is easy to use for all workers\n",
+            "   ✅ Nearby — jobs and tasks close to you\n\n",
+            "   🎯 Just say what you can do — and start earning.\n",
+            "Your workday starts with one message. Start now!\n\n",
+            "👉 Click 'registration' or select an action from the menu."
+          ],
+          "buttons": {
+            "to_registration": {
+              "text": "registration",
+              "type": "inline",
+              "way": "Registration",
+              "state": "EmployeeName"
+            }
+          }
+        }
+      }
+    },
+    "MainMenuEmployees": {
+      "messages": {
+        "MainMenu": {
+          "message": "Welcome to your main menu! Choose an action. You can view your profile or see your statistics.",
+          "buttons": {
+            "profile": {"text": "Profile", "type": "inline", "way": "ProfileEmployees"},
+            "statistics": {"text": "Statistics", "type": "inline", "way": "StatisticsEmployees"}
+          }
+        }
+      }
+    },
+    "ProfileEmployees": {
+      "messages": {
+        "ProfileInfo": {
+          "message": "Your profile information: {{ profile_info }}",
+          "buttons": {
+            "edit_profile": {"text": "Edit Profile", "type": "inline", "way": "EditProfileEmployees"},
+            "view_tasks": {"text": "View Tasks", "type": "inline", "way": "ViewTasksEmployees"}
+          }
+        }
+      }
+    },
+    "EditProfileEmployees": {
+      "messages": {
+        "EditName": {
+          "message": ["Enter your new name:"],
+          "invalid_message": ["Name must be at least 2 letters, no numbers or symbols. Try again."],
+          "buttons": {
+            "back": {"text": "Back", "way": "ProfileEmployees"},
+            "cancel": {"text": "Cancel", "way": "MainMenuEmployees"}
+          }
+        },
+        "EditSurname": {
+          "message": ["Enter your new surname:"],
+          "invalid_message": ["Surname must be at least 2 letters, no numbers or symbols. Try again."],
+          "buttons": {
+            "back": {"text": "Back", "way": "ProfileEmployees"},
+            "cancel": {"text": "Cancel", "way": "MainMenuEmployees"}
+          }
+        },
+        "EditPhone": {
+          "message": ["Enter your new phone number in the format +1234567890:"],
+          "invalid_message": ["Please enter a valid phone number. Try again."],
+          "buttons": {
+            "back": {"text": "Back", "way": "ProfileEmployees"},
+            "cancel": {"text": "Cancel", "way": "MainMenuEmployees"}
+          }
+        },
+        "EditPassport": {
+          "message": ["Enter your new passport data (series and number):"],
+          "invalid_message": ["Please enter valid passport data. Try again."],
+          "buttons": {
+            "back": {"text": "Back", "way": "ProfileEmployees"},
+            "cancel": {"text": "Cancel", "way": "MainMenuEmployees"}
+          }
+        }
+      }
+    },
+    "ViewTasksEmployees": {
+      "messages": {
+        "TasksList": {
+          "message": "Here are your tasks:",
+          "buttons": "{{ tasks_buttons }}"
+        },
+        "TaskDetails": {
+          "message": ["Task details:", "{{ task_details }}"]
+        }
+      }
+    },
+    "StatisticsEmployees": {
+      "messages": {
+        "Statistics": {
+          "message": "Your statistics: Average rating: {{ average_rating }} Reviews:",
+          "buttons": "{{ reviews_buttons }}"
+        },
+        "ReviewDetails": {
+          "message": "Review details: {{ review_details }}"
+        }
+      }
+    },
+    "Registration": {
+      "states": {
+        "EmployeeName": {
+          "messages": {
+            "EmployeeNameEnterMessage": {
+              "valid_message": [
+                "Great name! Now let's continue with the registration — please enter your surname."
+              ],
+              "invalid_message": [
+                "Please enter your real name — at least 2 letters, no numbers or symbols. For example: Ivan, Sergey, Maria. Try again."
+              ]
+            }
+          }
+        },
+        "EmployeeSurname": {
+          "previous_state": "EmployeeName",
+          "messages": {
+            "EmployeeSurnameEnterMessageValid": {
+              "message": [
+                "Now you can enter your patronymic name, but this is optional. If you don't want to, just click 'Skip'."
+              ],
+              "buttons": {
+                "to_birthday": {
+                  "text": "Skip",
+                  "type": "inline",
+                  "way": "Registration",
+                  "state": "EmployeeBirthday"
+                }
+              }
+            },
+            "EmployeeSurnameEnterMessageInvalid": {
+              "message": [
+                "Please enter your surname — letters only, minimum 2 characters. No numbers, emoticons or symbols. Try again."
+              ]
+            }
+          }
+        },
+        "EmployeePatronymic": {
+          "previous_state": "EmployeeSurname",
+          "messages": {
+            "EmployeePatronymicEnterMessageValid": {
+              "message": [
+                "Accepted. Now enter your date of birth in the format DD.MM.YYYY, for example: 15.03.1990."
+              ]
+            },
+            "EmployeePatronymicEnterMessageInvalid": {
+              "message": [
+                "Please enter your middle name using letters only, without numbers or symbols. Or click 'Skip' if you do not want to specify it."
+              ],
+              "buttons": {
+                "to_birthday": {
+                  "text": "Skip",
+                  "type": "inline",
+                  "way": "Registration",
+                  "state": "EmployeeBirthday"
+                }
+              }
+            }
+          }
+        },
+        "EmployeeBirthday": {
+          "previous_state": "EmployeePatronymic",
+          "messages": {
+            "EmployeeBirthdayEnterMessageValid": {
+              "message": [
+                "Thank you! Now specify your location — send a geotag or enter the name of the city. You can click the 'Send geolocation' button if you allow it."
+              ],
+              "buttons": {
+                "send_location": {
+                  "text": "Send geolocation",
+                  "type": "keyboard",
+                  "way": "Registration",
+                  "state": "EmployeeSendLocation"
+                }
+              }
+            },
+            "EmployeeBirthdayEnterMessageInvalid": {
+              "message": [
+                "Please enter the date in DD.MM.YYYY format, for example: 05.12.1987. Make sure the day, month and year are correct. Try again."
+              ]
+            }
+          }
+        },
+        "EmployeeChangeLocation": {
+          "previous_state": "EmployeeSendLocation",
+          "messages": {
+            "EmployeeChangeLocation": {
+              "message": "Please enter your location again — either send a geotag or type the name of your city.",
+              "buttons": {
+                "send_location": {
+                  "text": "Send geolocation",
+                  "type": "keyboard",
+                  "way": "Registration",
+                  "state": "EmployeeSendLocation"
+                }
+              }
+            }
+          }
+        },
+        "EmployeeSendLocation": {
+          "previous_state": "EmployeeBirthday",
+          "messages": {
+            "EmployeeLocationEnterMessage": {
+              "message": [
+                "You have specified: {location}. Please confirm the location or make changes."
+              ],
+              "buttons": {
+                "confirm_location": {
+                  "text": "confirm",
+                  "type": "inline",
+                  "way": "Registration",
+                  "state": "EmployeeConfirmLocation"
+                },
+                "change_location": {
+                  "text": "change",
+                  "type": "inline",
+                  "way": "Registration",
+                  "state": "EmployeeChangeLocation"
+                }
+              }
+            }
+          }
+        },
+        "EmployeeConfirmLocation": {
+          "previous_state": "EmployeeSendLocation",
+          "messages": {
+            "EmployeeConfirmLocationMessage": {
+              "message": [
+                "Great! Now please enter your phone number in the format +1234567890. This will help us keep your account secure."
+              ]
+            }
+          }
+        },
+        "EmployeePhone": {
+          "previous_state": "EmployeeConfirmLocation",
+          "messages": {
+            "EmployeePhoneEnterMessage": {
+              "valid_message": [
+                "Thank you for registering! Now enter your passport data (series and number)."
+              ],
+              "invalid_message": [
+                "Please enter your phone number in the format +1234567890. Make sure to include the country code. Try again."
+              ]
+            }
+          }
+        },
+        "EmployeePassport": {
+          "previous_state": "EmployeePhone",
+          "messages": {
+            "EmployeePassportEnterMessage": {
+              "valid_message": [
+                "Thank you for registering! You can now view tasks and start working. Click 'Main Menu' to get started."
+              ],
+              "invalid_message": [
+                "Please enter valid passport data. Try again."
+              ],
+              "buttons": {
+                "to_main_menu": {
+                  "text": "Main Menu",
+                  "type": "inline",
+                  "way": "MainMenuEmployees"
+                }
+              }
+            }
+          }
+        },
+        "EmployeeConfirmRegistration": {
+          "previous_state": "EmployeePassport",
+          "messages": {
+            "EmployeeConfirmRegistrationMessage": {
+              "message": [
+                "You have successfully completed the registration! Now you can view tasks and start working. Click 'Main Menu' to get started."
+              ],
+              "buttons": {
+                "to_main_menu": {
+                  "text": "Main Menu",
+                  "type": "inline",
+                  "way": "MainMenuEmployees"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

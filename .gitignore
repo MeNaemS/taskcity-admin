@@ -1,0 +1,8 @@
+.venv
+__pycache__
+configs/secrets.toml
+docker/dev/.env
+docker/prod/.env
+/loggs/
+loggs/
+*.sqlite3

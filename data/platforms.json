@@ -1,0 +1,335 @@
+{
+    "platforms": {
+        "Telegram": [
+            "Telegram", "Телеграм", "ТГ", "тг", "tg", "t.me", "tele", "телега",
+            "телеграмм", "telegram.org", "telega", "tgbot"
+        ],
+        "WhatsApp": [
+            "WhatsApp", "Вотсап", "Ватсап", "Вотсапп", "Ватсапп", "wa", "whatsapp",
+            "wapp", "whats", "ватс", "вотс", "watsapp", "whatsup"
+        ],
+        "Viber": [
+            "Viber", "Вайбер", "вайбер", "vbr", "veeber", "vayber", "vayberr", "viber.com"
+        ],
+        "Facebook Messenger": [
+            "Facebook Messenger", "Мессенджер", "ФБ Мессенджер", "FB Messenger",
+            "Facebook", "FB", "Мессенджер Фейсбука", "fb.com/messenger", "fbmsg"
+        ],
+        "Instagram": [
+            "Instagram", "Инстаграм", "Инстаграмм", "IG", "insta", "инста", "gram",
+            "instagram.com", "inst"
+        ],
+        "VK": [
+            "VK", "ВКонтакте", "ВК", "vk.com", "vkontakte", "vkontakte.ru",
+            "вконтакте", "вк", "вконтакт", "vkontakte.com"
+        ],
+        "Odnoklassniki": [
+            "Odnoklassniki", "Одноклассники", "OK", "odnoklassniki", "ok.ru",
+            "одноклассники", "ок", "ok.com"
+        ],
+        "Mail.ru Agent": [
+            "Mail.ru Agent", "Агент", "mail agent", "mail agent bot", "агент",
+            "агент mail.ru", "agent.mail.ru"
+        ],
+        "Yandex Messenger": [
+            "Yandex Messenger", "Яндекс Мессенджер", "Яндекс.Мессенджер",
+            "yandex messenger", "яндекс мессенджер", "mes.ya.ru"
+        ],
+        "Line": [
+            "Line", "LINE", "лайн", "лайн чат", "line.me"
+        ],
+        "KakaoTalk": [
+            "KakaoTalk", "카카오톡", "Kakao", "Какао", "kako", "kakao talk", "kakao.com"
+        ],
+        "WeChat": [
+            "WeChat", "Вичат", "weixin", "we chat", "wechat.com", "weixin.qq.com", "вичэт"
+        ],
+        "Discord": [
+            "Discord", "Дискорд", "дискорд", "дискор", "disc", "discord.com", "discordapp.com"
+        ],
+        "Slack": [
+            "Slack", "Слак", "слак", "slack.com", "слэк", "слэак"
+        ],
+        "Microsoft Teams": [
+            "Microsoft Teams", "Teams", "Майкрософт Тимс", "MS Teams",
+            "teams.microsoft.com", "тимс", "мстимс"
+        ],
+        "Snapchat": [
+            "Snapchat", "Снэпчат", "снэпчат", "snap", "snapchat.com", "снэп"
+        ],
+        "Signal": [
+            "Signal", "Сигнал", "сигнал", "signal.org", "сигнальный", "сигнал чат"
+        ],
+        "Threema": [
+            "Threema", "Трима", "трима", "threema.ch", "threema"
+        ],
+        "Element (Matrix)": [
+            "Element", "Matrix", "element.io", "matrix.org", "элемент", "матрикс", "элемент чат"
+        ],
+        "Kik": [
+            "Kik", "kik messenger", "kik.com", "кик", "кик мессенджер"
+        ],
+        "Botpress": [
+            "Botpress", "Ботпресс", "ботпресс", "botpress.com", "botpress.cloud"
+        ],
+        "Tilda": [
+            "Tilda", "Тильда", "tilda.cc", "tilda", "tilda form", "тильда", "тилда"
+        ],
+        "Jivo": [
+            "Jivo", "JivoChat", "Джива", "Дживачат", "jivo.com", "jivochat", "jivochat.com", "джива"
+        ],
+        "Tidio": [
+            "Tidio", "Тидио", "tidio.com", "tidio chat", "тидио"
+        ],
+        "LiveChat": [
+            "LiveChat", "Лайвчат", "лайвчат", "livechat.com", "livechatinc.com"
+        ]
+    },
+    "associations": {
+        "Facebook_Messenger": "Facebook Messenger",
+        "Mail_ru_Agent": "Mail.ru Agent",
+        "Yandex_Messenger": "Yandex Messenger",
+        "Microsoft_Teams": "Microsoft Teams",
+        "Element_Matrix": "Element (Matrix)"
+    },
+    "platform_settings": {
+        "Telegram": {
+            "token": {
+                "min_length": 40,
+                "max_length": 40,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "WhatsApp": {
+            "token": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Viber": {
+            "token": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Facebook Messenger": {
+            "token": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Instagram": {
+            "token": {
+                "min_length": 1,
+                "max_length": 256,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 1,
+                "max_length": 30,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "VK": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Odnoklassniki": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Mail.ru Agent": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Yandex Messenger": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Line": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "KakaoTalk": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "WeChat": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Discord": {
+            "token": {
+                "min_length": 85,
+                "max_length": 85,
+                "nullable": false
+            },
+            "username": {
+                "min_length": 5,
+                "max_length": 32,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": 16,
+                "max_length": 255,
+                "nullable": false
+            }
+        },
+        "Element (Matrix)": {
+            "token": {
+                "min_length": null,
+                "max_length": 64,
+                "nullable": false
+            },
+            "username": {
+                "min_length": null,
+                "max_length": null,
+                "nullable": false
+            },
+            "webhook_url": {
+                "min_length": null,
+                "max_length": null,
+                "nullable": true
+            }
+        }
+    }
+}

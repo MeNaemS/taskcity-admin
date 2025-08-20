@@ -1,0 +1,47 @@
+[default]
+debug = true
+log_level = "INFO"
+
+[default.database]
+engine = "django.db.backends.sqlite3"
+host = "localhost"
+port = 5432
+
+[default.redis]
+host = "localhost"
+port = 6379
+prefix = "taskcity-admin"
+
+[default.django]
+allowed_hosts = ["127.0.0.1", "localhost"]
+csrf_trusted_origins = []
+
+[development]
+log_level = "DEBUG"
+
+[development.database]
+engine = "django.db.backends.postgresql"
+host = "postgres"
+
+[development.redis]
+host = "redis"
+
+[development.django]
+allowed_hosts = ["127.0.0.1", "localhost", "taskcity-admin"]
+csrf_trusted_origins = []
+
+[production]
+debug = false
+log_level = "WARNING"
+
+[production.database]
+engine = "django.db.backends.postgresql"
+host = "postgres"
+
+[production.redis]
+host = "redis"
+
+[production.django]
+# ToDo: enter the server host/IP here
+allowed_hosts = ["127.0.0.1", "localhost", "taskcity-admin"]
+csrf_trusted_origins = []
